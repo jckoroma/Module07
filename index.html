@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luigi's Italian Restaurant | Home</title>
+
+  <!-- External stylesheet (required) -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- CSS font (allowed; not a “template/library”) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <!-- Text logo (your own design) -->
+      <a class="brand" href="index.html" aria-label="Luigi's Italian Restaurant home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-text">
+          <span class="brand-name">Luigi’s</span>
+          <span class="brand-tagline">Italian Restaurant</span>
+        </span>
+      </a>
+
+      <!-- CSS-only mobile nav toggle -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open menu">
+      <label class="nav-toggle-btn" for="nav-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true" class="hamburger"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary">
+        <!-- at least 4 links (required) -->
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#specials">Specials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Background image inside a container (required) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="kicker">Handmade pasta • Wood-fired favorites • Cozy vibes</p>
+        <h1 id="hero-title">Real Italian comfort food, made fresh daily.</h1>
+        <p class="lead">
+          Welcome to Luigi’s — a neighborhood spot for classic recipes, warm service,
+          and a little bit of “extra” on every plate.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#menu">View Menu</a>
+          <a class="btn btn-ghost" href="#contact">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>About Luigi’s</h2>
+          <p>
+            At Luigi’s, we keep it simple: quality ingredients, classic techniques,
+            and meals that feel like home. Whether you’re grabbing lunch or celebrating,
+            you’ll always find something comforting.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <!-- Inline SVG icon (no icon library) -->
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" focusable="false">
+                  <path d="M12 21s-7-4.6-7-11a7 7 0 0 1 14 0c0 6.4-7 11-7 11Z" fill="currentColor"/>
+                </svg>
+              </span>
+              Friendly, family-style atmosphere
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" focusable="false">
+                  <path d="M4 18h16v2H4v-2Zm2-3h12l2-9H4l2 9Zm1.6-7h8.8l-.8 5H8.4l-.8-5Z" fill="currentColor"/>
+                </svg>
+              </span>
+              Fresh ingredients & house-made sauces
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" focusable="false">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 5v5.4l3.6 2.1-1 1.7L11 13V7h2Z" fill="currentColor"/>
+                </svg>
+              </span>
+              Quick lunch, relaxed dinner
+            </li>
+          </ul>
+        </div>
+
+        <!-- Image #1 with shape + filter (required) -->
+        <figure class="photo-card">
+          <img src="images/pasta.jpg" alt="A bowl of pasta with fresh basil and grated cheese">
+          <figcaption>House-made pasta, every day.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-alt">
+      <div class="wrap">
+        <h2>Popular Menu Picks</h2>
+        <p class="muted">A few favorites (sample menu for the assignment):</p>
+
+        <div class="cards">
+          <!-- Image #2 with shape + filter -->
+          <article class="card">
+            <img src="images/pizza.jpg" alt="A wood-fired pizza with melted cheese and fresh toppings">
+            <div class="card-body">
+              <h3>Margherita Pizza</h3>
+              <p>San Marzano sauce, fresh mozzarella, basil.</p>
+              <p class="price">$16</p>
+            </div>
+          </article>
+
+          <!-- Image #3 with shape + filter -->
+          <article class="card">
+            <img src="images/salad.jpg" alt="A fresh green salad with tomatoes and vinaigrette">
+            <div class="card-body">
+              <h3>Garden Salad</h3>
+              <p>Crisp greens, tomatoes, parmesan, house vinaigrette.</p>
+              <p class="price">$6</p>
+            </div>
+          </article>
+
+          <!-- Image #4 with shape + filter -->
+          <article class="card">
+            <img src="images/dessert.jpg" alt="A plated dessert with cocoa dusting">
+            <div class="card-body">
+              <h3>Tiramisu</h3>
+              <p>Espresso-soaked layers, cocoa, creamy finish.</p>
+              <p class="price">$8</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="specials" class="section">
+      <div class="wrap callout" role="region" aria-label="Today’s special">
+        <div>
+          <h2>Today’s Special</h2>
+          <p class="lead">
+            Chicken Alfredo + side salad for <strong>$16</strong> (dine-in only).
+          </p>
+          <p class="muted">
+            Specials change daily — ask your server what’s cooking.
+          </p>
+        </div>
+        <a class="btn" href="#contact">Call to Order</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="wrap two-col">
+        <div>
+          <h2>Contact & Hours</h2>
+          <p>
+            <strong>Phone:</strong> <a href="tel:+19195551234">(919) 257-5309</a><br>
+            <strong>Address:</strong> 123 Olive Street, Raleigh, NC
+          </p>
+
+          <h3 class="subhead">Hours</h3>
+          <ul class="hours">
+            <li><span>Mon–Thu</span> <span>11am – 9pm</span></li>
+            <li><span>Fri</span> <span>11am – 10pm</span></li>
+            <li><span>Sat</span> <span>12pm – 10pm</span></li>
+            <li><span>Sun</span> <span>12pm – 8pm</span></li>
+          </ul>
+        </div>
+
+        <form class="form" action="#" method="post" aria-label="Reservation request">
+          <fieldset>
+            <legend>Reservation Request</legend>
+
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+
+            <label for="details">Details</label>
+            <textarea id="details" name="details" rows="4" placeholder="Date, time, party size..."></textarea>
+
+            <button class="btn" type="submit">Send</button>
+            <p class="form-note muted">This form is for class practice (no real submission).</p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Luigi’s Italian Restaurant • Made for 2026SP.WEB.210.0001 Module 07</p>
+      <p class="muted small">
+  Image Credits:<br>
+  Hero image: Pexels – https://www.pexels.com/photo/green-grapes-with-breads-1667427/<br>
+  Pizza image: Pexels – https://www.pexels.com/photo/person-slicing-pizza-2233348/<br>
+  Salad image: Pexels – https://www.pexels.com/photo/vegetable-salad-with-wheat-bread-on-the-side-1213710/<br>
+  Pasta image: Pexels – https://www.pexels.com/photo/delicious-italian-pasta-with-fresh-basil-leaves-32754631/<br>
+  Dessert image: Pexels – https://www.pexels.com/photo/a-piece-of-cake-on-saucer-6403383/
+</p>
+    </div>
+  </footer>
+</body>
+</html>
